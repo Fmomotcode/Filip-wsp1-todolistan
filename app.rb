@@ -13,7 +13,10 @@ class App < Sinatra::Base
       return @db
     end
 
-    get '/' do        
+    get '/todo' do        
+        @todo = db.execute('SELECT * FROM todos WHERE completed = 0')
+        @finish = db.execute('SELECT * FROM todos WHERE completed = 1')
+        ap @todo
         erb(:'todos/index')
     end
 

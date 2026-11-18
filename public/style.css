@@ -5,3 +5,20 @@ body {
   font-size: x-large;
   margin: 1em;
 }
+
+#list {
+  border-radius: 20px;
+  display: flex;
+  flex-direction: row;
+  gap: 100px;
+}
+
+.delning {
+  display: flex;
+  flex-direction: column;
+  background-color: aqua;
+  height: auto;
+  width: auto;
+  padding: 20px;
+  border-radius: 20px;
+}

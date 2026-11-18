@@ -1,1 +1,21 @@
-<img src="/img/glhf.png">
+<h1>Todo applikation</h1>
+
+<h2>Todo</h2>
+<ul id = "list">
+    <% @todo.each do |todos| %>
+        <li class = "delning">
+            <h3><%= todos["name"] %></h3>
+            <p><%= todos["description"]%></p>
+        </li>
+    <% end %>   
+</ul>
+
+<h2>Färdiga</h2>
+<ul id = "list">
+    <% @finish.each do |todos| %>
+        <li class = "delning">
+            <h3><%= todos["name"] %></h3>
+            <p><%= todos["description"]%></p>
+        </li>
+    <% end %>   
+</ul>
