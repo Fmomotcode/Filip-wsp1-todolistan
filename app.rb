@@ -31,5 +31,11 @@ class App < Sinatra::Base
       redirect("/todo")
     end
 
+     get '/todo/:id/edit' do | id |
+      ap id
+      @todo = db.execute('SELECT * FROM todos WHERE id=?',id).first
+      erb(:"todos/edit")
+    end
+
 
 end
