@@ -1,21 +1,48 @@
 <h1>Todo applikation</h1>
 
-<h2>Todo</h2>
-<ul id = "list">
-    <% @todo.each do |todos| %>
-        <li class = "delning">
-            <h3><%= todos["name"] %></h3>
-            <p><%= todos["description"]%></p>
-        </li>
-    <% end %>   
-</ul>
+<div id = "wrapper">
+    <div id = "todo_lista">
+        <h2>Todo</h2>
+        <ul id = "list">
+            <% @todo.each do |todos| %>
+                <li class = "delning">
+                    <a href="/todo/<%= todos["id"]%>">
+                    <h3><%= todos["name"] %></h3>
+                    </a>
+                    <p><%= todos["description"]%></p>
+                </li>
+            <% end %>   
+        </ul>
 
-<h2>Färdiga</h2>
-<ul id = "list">
-    <% @finish.each do |todos| %>
-        <li class = "delning">
-            <h3><%= todos["name"] %></h3>
-            <p><%= todos["description"]%></p>
-        </li>
-    <% end %>   
-</ul>
+        <h2>Färdiga</h2>
+        <ul id = "list">
+            <% @finish.each do |todos| %>
+                <li class = "delning">
+                    <a href="/todo/<%= todos["id"]%>">
+                    <h3><%= todos["name"] %></h3>
+                    </a>
+                    <p><%= todos["description"]%></p>
+                    <form class = "delete" action="/todo/<%=todos["id"]%>/delete" method="post">
+                    <input type="submit" value= "Ta bort">
+                    </form>
+                </li>
+            <% end %>   
+        </ul>
+    </div>
+
+    <div id = "ny_todo">
+        <h2>Vill du lägga till en ny todo?</h2>
+        <form class="ny">
+            <label for="fname">Namn Todo:</label><br>
+            <input type="text" id="fname" name="fname"><br>
+
+            <label for="taste">Beskrivning:</label><br>
+            <input type="text" id="taste" name="taste"><br>
+
+            <label for="beskriv">Kategori:</label><br>
+            <input type="text" id="beskriv" name="beskriv"><br>
+
+            <input type="submit" value="Skapa ToDo">
+        </form>
+    </div>
+</div>

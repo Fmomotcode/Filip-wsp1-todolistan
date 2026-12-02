@@ -1,6 +1,6 @@
 body {
   font-family: sans-serif;
-  color: #666;
+  color: #837b7b;
   background-color: #f1f1f1;
   font-size: x-large;
   margin: 1em;
@@ -10,15 +10,49 @@ body {
   border-radius: 20px;
   display: flex;
   flex-direction: row;
-  gap: 100px;
+  gap: 20px;
 }
 
 .delning {
   display: flex;
   flex-direction: column;
-  background-color: aqua;
+  background-color: rgb(40, 177, 222);
   height: auto;
   width: auto;
   padding: 20px;
   border-radius: 20px;
+}
+
+a {
+  text-decoration: none;
+}
+
+p {
+  color: white;
+}
+
+h2, h3 {
+  color: black;
+}
+
+#wrapper {
+  display: flex;
+  flex-direction: row;
+  gap: 200px;
+  justify-content: flex-start;
+}
+
+.ny {
+  background-color: rgb(40, 177, 222);
+  border-radius: 20px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  color: white;
+}
+
+.delete {
+  border-radius: 20px;
+  height: 20px;
+  width: auto;
 }

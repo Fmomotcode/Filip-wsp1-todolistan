@@ -1,0 +1,10 @@
+<h2>Mer info om: <%= @todo['name'] %></h2>
+
+<p><i>Beskrivning:</i> <%= @todo['description'] %></p>
+<p><i>Status:</i> <%= status = ""
+    if @todo['completed'] == 1
+        status = "Färdig"
+    else
+        status = "Kvar att göra"
+    end%></p>
+
